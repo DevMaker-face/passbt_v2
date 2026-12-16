@@ -1,0 +1,8 @@
+{
+  "name": "PassVault-BT",
+  "description": "Gestor de contraseñas offline-first con auto-tipo por teclado Bluetooth HID, TOTP 2FA y cifrado local.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

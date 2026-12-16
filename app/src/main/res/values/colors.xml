@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pv_background">#141317</color>
+    <color name="pv_surface">#1C1B1F</color>
+    <color name="pv_primary">#FFD600</color>
+</resources>

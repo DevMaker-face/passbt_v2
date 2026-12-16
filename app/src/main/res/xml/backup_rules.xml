@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <exclude domain="file" path="vault_*.enc" />
+    <exclude domain="file" path="duress_vault_*.enc" />
+    <exclude domain="sharedpref" path="vault_prefs.xml" />
+    <exclude domain="sharedpref" path="vault_salt.xml" />
+</full-backup-content>

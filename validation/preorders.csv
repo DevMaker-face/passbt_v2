@@ -1,0 +1,4 @@
+timestamp,email,confirmed,amount,currency,tx_hash,source
+# Example:
+# 2025-01-20T15:00:00Z,user@example.com,YES,29,USDC,0x1234...,email_campaign
+# 2025-01-21T09:15:00Z,dev@company.com,YES,29,USDC,0x5678...,email_campaign

@@ -1,0 +1,40 @@
+# --- Rust ---
+/core/target/
+**/*.rs.bk
+
+# --- Android / Gradle ---
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+android/captures/
+android/externalNativeBuild/
+*.apk
+*.aab
+*.ap_
+
+# Binarios JNI precompilados (regenerar con build.sh / cargo ndk)
+android/app/src/main/jniLibs/**/*.so
+
+# --- Keystores & secretos ---
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+*.crt
+.env
+.env.*
+!.env.example
+
+# --- IDE / SO ---
+.idea/
+.vscode/
+*.iml
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini

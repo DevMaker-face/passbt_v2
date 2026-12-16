@@ -1,0 +1,4 @@
+timestamp,email,feature_request,source_community,utm_source,utm_medium,utm_campaign
+# Example:
+# 2025-01-15T10:30:00Z,user@example.com,"Auto-tipo en banco Chile",r/privacyES,reddit,organic,passvault-launch
+# 2025-01-15T11:45:00Z,dev@company.com,"TOTP + auto-tipo GitHub",r/selfhosted,reddit,organic,passvault-launch

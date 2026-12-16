@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PassVault-BT</string>
+    <string name="app_name_short">PassVault</string>
+
+    <string name="welcome_title">PassVault-BT</string>
+    <string name="welcome_subtitle">Bóveda cifrada offline con auto-tipo por teclado Bluetooth HID</string>
+    <string name="create_vault">Crear bóveda</string>
+    <string name="import_vault">Importar bóveda existente</string>
+
+    <string name="master_password_hint">Contraseña maestra</string>
+    <string name="confirm_password_hint">Confirmar contraseña</string>
+    <string name="password_strength_weak">Débil</string>
+    <string name="password_strength_fair">Regular</string>
+    <string name="password_strength_good">Buena</string>
+    <string name="password_strength_strong">Fuerte</string>
+
+    <string name="vault_locked">Bóveda bloqueada</string>
+    <string name="vault_unlocked">Bóveda desbloqueada</string>
+    <string name="unlock">Desbloquear</string>
+    <string name="lock">Bloquear</string>
+    <string name="search_hint">Buscar entradas, usuarios o URLs…</string>
+    <string name="add_entry">Añadir entrada</string>
+    <string name="settings">Configuración</string>
+
+    <string name="entry_login">Login</string>
+    <string name="entry_secure_note">Nota segura</string>
+    <string name="entry_credit_card">Tarjeta de crédito</string>
+    <string name="entry_identity">Identidad</string>
+    <string name="entry_totp">2FA (TOTP)</string>
+    <string name="entry_ssh_key">Clave SSH</string>
+    <string name="entry_passkey">Passkey</string>
+
+    <string name="autotype_title">Auto-tipo Bluetooth HID</string>
+    <string name="autotype_status_connected">Conectado como teclado HID</string>
+    <string name="autotype_status_disconnected">Desconectado</string>
+    <string name="autotype_status_connecting">Conectando…</string>
+
+    <string name="hid_notification_channel_name">Teclado Bluetooth HID</string>
+    <string name="hid_notification_channel_desc">Mantiene activa la conexión Bluetooth HID para auto-tipo</string>
+    <string name="hid_notification_title">PassVault-HID activo</string>
+    <string name="hid_notification_text">Listo para enviar pulsaciones de teclado Bluetooth</string>
+
+    <string name="content_desc_unlock">Desbloquear bóveda</string>
+    <string name="content_desc_lock">Bloquear bóveda</string>
+    <string name="content_desc_autotype">Enviar auto-tipo Bluetooth</string>
+    <string name="content_desc_settings">Configuración y seguridad</string>
+    <string name="content_desc_add_entry">Añadir nueva entrada</string>
+    <string name="content_desc_search">Buscar en la bóveda</string>
+    <string name="content_desc_show_password">Mostrar u ocultar contraseña</string>
+</resources>

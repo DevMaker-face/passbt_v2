@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="file" path="vault_*.enc" />
+        <exclude domain="file" path="duress_vault_*.enc" />
+        <exclude domain="sharedpref" path="vault_prefs.xml" />
+        <exclude domain="sharedpref" path="vault_salt.xml" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="file" path="vault_*.enc" />
+        <exclude domain="file" path="duress_vault_*.enc" />
+        <exclude domain="sharedpref" path="vault_prefs.xml" />
+        <exclude domain="sharedpref" path="vault_salt.xml" />
+    </device-transfer>
+</data-extraction-rules>

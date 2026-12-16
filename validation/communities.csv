@@ -1,0 +1,11 @@
+community,platform,members,activity_level,top_pains,tools_paid,url,notes
+r/privacyES,Reddit,15000,high,"cloud sync, subscription, breach, no offline","Bitwarden, 1Password, KeePass","https://reddit.com/r/privacyES",
+r/selfhosted,Reddit,500000,high,"vendor lock-in, subscription, data ownership","Bitwarden, Vaultwarden, KeePass","https://reddit.com/r/selfhosted",
+r/Argentina,Reddit,300000,high,"banking security, gov surveillance, inflation","Bitwarden, 1Password","https://reddit.com/r/Argentina",
+r/Mexico,Reddit,400000,high,"cartel surveillance, banking fraud, privacy","Bitwarden, 1Password","https://reddit.com/r/Mexico",
+r/Chile,Reddit,200000,high,"privacy law, banking security, protests","Bitwarden, 1Password","https://reddit.com/r/Chile",
+Seguridad Informática,Telegram,10000,medium,"malware, phishing, credential theft","Bitwarden, KeePass","https://t.me/seguridadinformatica",
+Privacidad y Seguridad ES,Telegram,5000,medium,"data brokers, tracking, cloud leaks","Bitwarden, KeePass, self-hosted","https://t.me/privacidadseguridad",
+Forobeta - Seguridad,Forobeta,50000,medium,"account takeover, credential stuffing","Bitwarden, 1Password, LastPass","https://forobeta.com/foros/seguridad-informatica.321/",
+r/Bitwarden,Reddit,80000,high,"cloud sync issues, premium features, UI","Bitwarden (free/premium)","https://reddit.com/r/Bitwarden",
+r/KeePass,Reddit,30000,medium,"sync difficulty, no mobile app, UI","KeePass (free)","https://reddit.com/r/KeePass",
