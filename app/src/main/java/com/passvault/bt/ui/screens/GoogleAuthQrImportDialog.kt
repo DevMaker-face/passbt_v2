@@ -93,17 +93,6 @@ fun GoogleAuthQrImportDialog(
     var scannedBatchIndices by remember { mutableStateOf<Set<Int>>(emptySet()) }
     var expectedBatchSize by remember { mutableStateOf(1) }
 
-    val imageScanner = remember {
-        BarcodeScanning.getClient(
-            BarcodeScannerOptions.Builder()
-                .setBarcodeFormats(Barcode.FORMAT_QR_CODE)
-                .build()
-        )
-    }
-    DisposableEffect(Unit) {
-        onDispose { runCatching { imageScanner.close() } }
-    }
-
     fun normalizeSecret(secret: String): String =
         secret.uppercase(Locale.US).replace("=", "").replace(" ", "").replace("-", "").trim()
 
@@ -163,7 +152,12 @@ fun GoogleAuthQrImportDialog(
         errorMessage = null
         runCatching {
             val image = InputImage.fromFilePath(context, uri)
-            imageScanner.process(image)
+            val scanner = BarcodeScanning.getClient(
+                BarcodeScannerOptions.Builder()
+                    .setBarcodeFormats(Barcode.FORMAT_QR_CODE)
+                    .build()
+            )
+            scanner.process(image)
                 .addOnSuccessListener { barcodes ->
                     isProcessingImage = false
                     val candidate = barcodes
@@ -182,6 +176,9 @@ fun GoogleAuthQrImportDialog(
                 .addOnFailureListener { err ->
                     isProcessingImage = false
                     errorMessage = "No se pudo leer el QR de la imagen: ${err.localizedMessage}"
+                }
+                .addOnCompleteListener {
+                    runCatching { scanner.close() }
                 }
         }.onFailure { err ->
             isProcessingImage = false
